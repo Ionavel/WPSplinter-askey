@@ -1,0 +1,32 @@
+# Proprietary vendor binaries — do NOT publish
+firmware/
+
+# Credential / session files
+HANDOFF.md
+psi.bin
+psi.bin.xml
+*.pcap
+
+# Backups
+*.bak*
+*_backup_*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Scratchpad / temp
+scratchpad/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
